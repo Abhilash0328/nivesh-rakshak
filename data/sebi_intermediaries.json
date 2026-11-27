@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "dataset_name": "sebi_intermediaries",
+    "source_name": "SEBI Registered Intermediaries Portal (Seeded Reference Snapshot)",
+    "source_url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=13",
+    "snapshot_date": "2026-11-27",
+    "is_seeded_snapshot": true,
+    "honesty_note": "Curated snapshot of major SEBI-registered stock brokers for offline/hackathon verification. Live verification should cross-check SEBI's official intermediary portal."
+  },
+  "records": [
+    {
+      "name": "Zerodha Broking Limited",
+      "aliases": ["Zerodha", "Zerodha Broking", "Zerodha Broking Ltd"],
+      "reg_no": "INZ000031633",
+      "category": "Stock Broker",
+      "official_domains": ["zerodha.com", "kite.zerodha.com", "console.zerodha.com"],
+      "status": "active",
+      "source_url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=13"
+    },
+    {
+      "name": "Nextbillion Technology Private Limited",
+      "aliases": ["Groww", "Groww Invest Tech", "Nextbillion Technology"],
+      "reg_no": "INZ000301838",
+      "category": "Stock Broker",
+      "official_domains": ["groww.in"],
+      "status": "active",
+      "source_url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=13"
+    },
+    {
+      "name": "Angel One Limited",
+      "aliases": ["Angel One", "Angel Broking", "Angel One Ltd"],
+      "reg_no": "INZ000161534",
+      "category": "Stock Broker",
+      "official_domains": ["angelone.in"],
+      "status": "active",
+      "source_url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=13"
+    },
+    {
+      "name": "Motilal Oswal Financial Services Limited",
+      "aliases": ["Motilal Oswal", "MOFSL", "Motilal Oswal Financial Services"],
+      "reg_no": "INZ000158836",
+      "category": "Stock Broker",
+      "official_domains": ["motilaloswal.com"],
+      "status": "active",
+      "source_url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=13"
+    },
+    {
+      "name": "ICICI Securities Limited",
+      "aliases": ["ICICI Direct", "ICICI Securities", "ICICIdirect"],
+      "reg_no": "INZ000183631",
+      "category": "Stock Broker",
+      "official_domains": ["icicidirect.com", "icicisecurities.com"],
+      "status": "active",
+      "source_url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=13"
+    },
+    {
+      "name": "HDFC Securities Limited",
+      "aliases": ["HDFC Securities", "HDFC Sec", "HDFC SKY"],
+      "reg_no": "INZ000186937",
+      "category": "Stock Broker",
+      "official_domains": ["hdfcsec.com", "hdfcsky.com"],
+      "status": "active",
+      "source_url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=13"
+    },
+    {
+      "name": "Kotak Securities Limited",
+      "aliases": ["Kotak Securities", "Kotak Neo", "Kotak Sec"],
+      "reg_no": "INZ000200137",
+      "category": "Stock Broker",
+      "official_domains": ["kotaksecurities.com", "kotakneo.com"],
+      "status": "active",
+      "source_url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=13"
+    },
+    {
+      "name": "RKSV Securities India Private Limited",
+      "aliases": ["Upstox", "RKSV Securities", "Upstox Securities"],
+      "reg_no": "INZ000185137",
+      "category": "Stock Broker",
+      "official_domains": ["upstox.com"],
+      "status": "active",
+      "source_url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=13"
+    },
+    {
+      "name": "Sharekhan Limited",
+      "aliases": ["Sharekhan", "Mirae Asset Sharekhan"],
+      "reg_no": "INZ000171337",
+      "category": "Stock Broker",
+      "official_domains": ["sharekhan.com"],
+      "status": "active",
+      "source_url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=13"
+    },
+    {
+      "name": "SBICAP Securities Limited",
+      "aliases": ["SBI Securities", "SBICAP Securities", "SBI Cap"],
+      "reg_no": "INZ000200032",
+      "category": "Stock Broker",
+      "official_domains": ["sbisecurities.in"],
+      "status": "active",
+      "source_url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=13"
+    },
+    {
+      "name": "5paisa Capital Limited",
+      "aliases": ["5paisa", "5paisa Capital"],
+      "reg_no": "INZ000010231",
+      "category": "Stock Broker",
+      "official_domains": ["5paisa.com"],
+      "status": "active",
+      "source_url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=13"
+    },
+    {
+      "name": "Raise Securities Private Limited",
+      "aliases": ["Dhan", "Raise Securities"],
+      "reg_no": "INZ000006031",
+      "category": "Stock Broker",
+      "official_domains": ["dhan.co"],
+      "status": "active",
+      "source_url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=13"
+    }
+  ]
+}

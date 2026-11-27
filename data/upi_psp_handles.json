@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "dataset_name": "upi_psp_handles",
+    "source_name": "NPCI Verified UPI PSP Handles & SEBI @valid Guidance (Seeded Snapshot)",
+    "source_url": "https://www.npci.org.in/what-we-do/upi/3rd-party-apps",
+    "snapshot_date": "2026-11-27",
+    "is_seeded_snapshot": true,
+    "honesty_note": "Reference map of valid NPCI UPI PSP handles. Presence in this list only confirms a real payment handle exists—not that the payee is a registered broker."
+  },
+  "handles": {
+    "ybl": "PhonePe (Yes Bank)",
+    "ibl": "PhonePe (ICICI Bank)",
+    "axl": "PhonePe (Axis Bank)",
+    "okicici": "Google Pay (ICICI Bank)",
+    "oksbi": "Google Pay (SBI)",
+    "okaxis": "Google Pay (Axis Bank)",
+    "okhdfcbank": "Google Pay (HDFC Bank)",
+    "paytm": "Paytm Payments Bank",
+    "ptyes": "Paytm (Yes Bank)",
+    "ptaxis": "Paytm (Axis Bank)",
+    "ptsbi": "Paytm (SBI)",
+    "pthdfc": "Paytm (HDFC Bank)",
+    "upi": "BHIM / NPCI",
+    "icici": "ICICI Bank",
+    "sbi": "State Bank of India",
+    "hdfcbank": "HDFC Bank",
+    "apl": "Amazon Pay (Axis Bank)",
+    "yapl": "Amazon Pay (Yes Bank)",
+    "fbl": "Federal Bank",
+    "airtel": "Airtel Payments Bank",
+    "jio": "Jio Payments Bank",
+    "kotak": "Kotak Mahindra Bank",
+    "indus": "IndusInd Bank",
+    "waicici": "WhatsApp Pay (ICICI Bank)",
+    "wasbi": "WhatsApp Pay (SBI)",
+    "wahdfcbank": "WhatsApp Pay (HDFC Bank)",
+    "waaxis": "WhatsApp Pay (Axis Bank)",
+    "valid": "SEBI Validated Intermediary Handle (@valid)"
+  }
+}

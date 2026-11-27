@@ -1,0 +1,40 @@
+{
+  "snapshot_date": "2026-11-27",
+  "stages": [
+    {
+      "id": "hook",
+      "step": 1,
+      "en": { "label": "Hook", "desc": "Strangers add you to a WhatsApp stock group promising big daily gains or free tips." },
+      "hi": { "label": "ललचाना", "desc": "अनजान लोग बड़े मुनाफे का वादा करके आपको शेयर टिप्स ग्रुप में जोड़ते हैं।" },
+      "kn": { "label": "ಆಕರ್ಷಣೆ", "desc": "ಅಪರಿಚಿತರು ದೊಡ್ಡ ಲಾಭದ ಭರವಸೆ ನೀಡಿ ನಿಮ್ಮನ್ನು ಷೇರು ಸಲಹೆ ಗುಂಪಿಗೆ ಸೇರಿಸುತ್ತಾರೆ." }
+    },
+    {
+      "id": "fake_wins",
+      "step": 2,
+      "en": { "label": "Fake Wins", "desc": "Shill accounts post identical profit screenshots to build false social proof." },
+      "hi": { "label": "नकली मुनाफा", "desc": "नकली सदस्य बार-बार एक जैसे मुनाफे के स्क्रीनशॉट डालकर भरोसा जीतते हैं।" },
+      "kn": { "label": "ನಕಲಿ ಲಾಭ", "desc": "ನಕಲಿ ಖಾತೆಗಳು ಒಂದೇ ರೀತಿಯ ಲಾಭದ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಹಂಚಿ ನಂಬಿಕೆ ಹುಟ್ಟಿಸುತ್ತವೆ." }
+    },
+    {
+      "id": "vip_group",
+      "step": 3,
+      "en": { "label": "VIP Group", "desc": "You are moved to a 'VIP / Institutional' group and asked to pay into personal UPI IDs." },
+      "hi": { "label": "VIP ग्रुप", "desc": "आपको नए VIP ग्रुप में ले जाकर निजी UPI खातों में पैसे जमा करने को कहा जाता है।" },
+      "kn": { "label": "VIP ಗುಂಪು", "desc": "ನಿಮ್ಮನ್ನು VIP ಗುಂಪಿಗೆ ಸೇರಿಸಿ ವೈಯಕ್ತಿಕ UPI ಖಾತೆಗೆ ಹಣ ಪಾವತಿಸಲು ಕೇಳುತ್ತಾರೆ." }
+    },
+    {
+      "id": "app_download",
+      "step": 4,
+      "en": { "label": "Fake App / APK", "desc": "Scammers send a sideloaded .apk or look-alike website showing fake rising balances." },
+      "hi": { "label": "नकली ऐप / APK", "desc": "ठग Play Store के बाहर का APK ऐप या नकली वेबसाइट खुलवाकर झूठा मुनाफा दिखाते हैं।" },
+      "kn": { "label": "ನಕಲಿ ಆ್ಯಪ್ / APK", "desc": "Play Store ಹೊರಗಿನ APK ಆ್ಯಪ್ ಅಥವಾ ನಕಲಿ ವೆಬ್‌ಸೈಟ್ ಮೂಲಕ ಸುಳ್ಳು ಲಾಭ ತೋರಿಸುತ್ತಾರೆ." }
+    },
+    {
+      "id": "withdrawal_block",
+      "step": 5,
+      "en": { "label": "Withdrawal Block", "desc": "When you try to withdraw, they freeze your account and demand extra 'tax' or 'unlock' fees." },
+      "hi": { "label": "निकासी रोकना", "desc": "पैसे निकालने पर खाता फ्रीज करके 'टैक्स' या 'अनलॉक फीस' के नाम पर और पैसे माँगते हैं।" },
+      "kn": { "label": "ಹಣ ತಡೆ", "desc": "ಹಣ ಹಿಂಪಡೆಯಲು ಹೋದಾಗ ಖಾತೆ ತಡೆಹಿಡಿದು 'ತೆರಿಗೆ' ಅಥವಾ 'ಶುಲ್ಕ' ಕೇಳುತ್ತಾರೆ." }
+    }
+  ]
+}

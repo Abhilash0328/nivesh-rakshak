@@ -1,0 +1,17 @@
+{
+  "name": "Nivesh Rakshak — Investment Scam Checker",
+  "short_name": "Nivesh Rakshak",
+  "description": "Privacy-first WhatsApp investment-scam checker with in-browser phone masking, SEBI-cited red flags, and Kannada/Hindi/English guidance.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%230f766e'/%3E%3Cpath d='M96 34L44 58v38c0 34 22 64 52 72 30-8 52-38 52-72V58L96 34zm-10 86L62 96l10-10 14 14 34-34 10 10-44 44z' fill='%23ffffff'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}

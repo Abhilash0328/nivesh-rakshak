@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "dataset_name": "scam_domains",
+    "source_name": "Known Scam & Typosquat Domain Reference List (Seeded Snapshot)",
+    "source_url": "https://cybercrime.gov.in/",
+    "snapshot_date": "2026-11-27",
+    "is_seeded_snapshot": true,
+    "honesty_note": "Seeded list of known fake-broker/APK scam patterns and hackathon evaluation domains with snapshot domain ages. Live RDAP checks can be enabled at runtime."
+  },
+  "records": [
+    {
+      "domain": "fii-block-desk.in",
+      "category": "fake_fii_apk",
+      "impersonated_brand": "Motilal Oswal",
+      "estimated_age_days": 14,
+      "source_url": "https://cybercrime.gov.in/",
+      "notes": "Known fake institutional trading APK lure domain (seeded eval fixture)."
+    },
+    {
+      "domain": "zerodha-vip-trade.com",
+      "category": "typosquat_broker",
+      "impersonated_brand": "Zerodha",
+      "estimated_age_days": 9,
+      "source_url": "https://cybercrime.gov.in/",
+      "notes": "Look-alike domain impersonating Zerodha VIP desk."
+    },
+    {
+      "domain": "motilal-qib-desk.in",
+      "category": "typosquat_broker",
+      "impersonated_brand": "Motilal Oswal",
+      "estimated_age_days": 11,
+      "source_url": "https://cybercrime.gov.in/",
+      "notes": "Look-alike domain impersonating Motilal Oswal QIB desk."
+    },
+    {
+      "domain": "angelone-institutional.top",
+      "category": "typosquat_broker",
+      "impersonated_brand": "Angel One",
+      "estimated_age_days": 6,
+      "source_url": "https://cybercrime.gov.in/",
+      "notes": "Newly registered .top domain impersonating Angel One."
+    },
+    {
+      "domain": "groww-ipo-allotment.xyz",
+      "category": "typosquat_broker",
+      "impersonated_brand": "Groww",
+      "estimated_age_days": 18,
+      "source_url": "https://cybercrime.gov.in/",
+      "notes": "Fake IPO allotment portal impersonating Groww."
+    },
+    {
+      "domain": "sebi-verify-portal.xyz",
+      "category": "fake_regulator",
+      "impersonated_brand": "SEBI",
+      "estimated_age_days": 5,
+      "source_url": "https://www.sebi.gov.in/",
+      "notes": "Impersonates SEBI verification portal on non-.gov.in TLD."
+    }
+  ]
+}

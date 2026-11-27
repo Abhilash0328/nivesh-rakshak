@@ -1,0 +1,111 @@
+{
+  "metadata": {
+    "dataset_name": "stock_profiles",
+    "source_name": "NSE/BSE Market Cap & Volume Spike Profile (Seeded Reference Snapshot)",
+    "source_url": "https://www.nseindia.com/market-data/live-equity-market",
+    "snapshot_date": "2026-11-27",
+    "is_seeded_snapshot": true,
+    "honesty_note": "Illustrative reference snapshot of market-cap tiers and volatility profiles for pump-and-dump detection demos. Live market feeds are not queried in offline mode."
+  },
+  "records": [
+    {
+      "symbol": "GTLINFRA",
+      "company_name": "GTL Infrastructure Limited",
+      "market_cap_cr": 2450,
+      "cap_category": "small",
+      "recent_price_change_30d_pct": 46.5,
+      "recent_volume_spike_ratio": 4.8,
+      "source_url": "https://www.nseindia.com/get-quotes/equity?symbol=GTLINFRA"
+    },
+    {
+      "symbol": "RPOWER",
+      "company_name": "Reliance Power Limited",
+      "market_cap_cr": 14800,
+      "cap_category": "small",
+      "recent_price_change_30d_pct": 38.2,
+      "recent_volume_spike_ratio": 3.9,
+      "source_url": "https://www.nseindia.com/get-quotes/equity?symbol=RPOWER"
+    },
+    {
+      "symbol": "URJA",
+      "company_name": "Urja Global Limited",
+      "market_cap_cr": 980,
+      "cap_category": "micro",
+      "recent_price_change_30d_pct": 62.0,
+      "recent_volume_spike_ratio": 6.4,
+      "source_url": "https://www.nseindia.com/get-quotes/equity?symbol=URJA"
+    },
+    {
+      "symbol": "VAKRANGEE",
+      "company_name": "Vakrangee Limited",
+      "market_cap_cr": 2800,
+      "cap_category": "small",
+      "recent_price_change_30d_pct": 34.0,
+      "recent_volume_spike_ratio": 3.5,
+      "source_url": "https://www.nseindia.com/get-quotes/equity?symbol=VAKRANGEE"
+    },
+    {
+      "symbol": "JPPOWER",
+      "company_name": "Jaiprakash Power Ventures Limited",
+      "market_cap_cr": 12400,
+      "cap_category": "small",
+      "recent_price_change_30d_pct": 29.5,
+      "recent_volume_spike_ratio": 3.2,
+      "source_url": "https://www.nseindia.com/get-quotes/equity?symbol=JPPOWER"
+    },
+    {
+      "symbol": "ELCIDIN",
+      "company_name": "Elcid Investments Limited",
+      "market_cap_cr": 4600,
+      "cap_category": "small",
+      "recent_price_change_30d_pct": 54.0,
+      "recent_volume_spike_ratio": 5.2,
+      "source_url": "https://www.bseindia.com/stock-share-price/elcid-investments-ltd/elcidin/503681/"
+    },
+    {
+      "symbol": "TATAMOTORS",
+      "company_name": "Tata Motors Limited",
+      "market_cap_cr": 320000,
+      "cap_category": "large",
+      "recent_price_change_30d_pct": 4.2,
+      "recent_volume_spike_ratio": 1.1,
+      "source_url": "https://www.nseindia.com/get-quotes/equity?symbol=TATAMOTORS"
+    },
+    {
+      "symbol": "RELIANCE",
+      "company_name": "Reliance Industries Limited",
+      "market_cap_cr": 1850000,
+      "cap_category": "large",
+      "recent_price_change_30d_pct": 2.1,
+      "recent_volume_spike_ratio": 1.0,
+      "source_url": "https://www.nseindia.com/get-quotes/equity?symbol=RELIANCE"
+    },
+    {
+      "symbol": "INFY",
+      "company_name": "Infosys Limited",
+      "market_cap_cr": 760000,
+      "cap_category": "large",
+      "recent_price_change_30d_pct": 3.4,
+      "recent_volume_spike_ratio": 1.05,
+      "source_url": "https://www.nseindia.com/get-quotes/equity?symbol=INFY"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "company_name": "HDFC Bank Limited",
+      "market_cap_cr": 1320000,
+      "cap_category": "large",
+      "recent_price_change_30d_pct": 1.8,
+      "recent_volume_spike_ratio": 0.95,
+      "source_url": "https://www.nseindia.com/get-quotes/equity?symbol=HDFCBANK"
+    },
+    {
+      "symbol": "NIFTYBEES",
+      "company_name": "Nippon India ETF Nifty 50 BeES",
+      "market_cap_cr": 34000,
+      "cap_category": "etf",
+      "recent_price_change_30d_pct": 1.5,
+      "recent_volume_spike_ratio": 1.0,
+      "source_url": "https://www.nseindia.com/get-quotes/equity?symbol=NIFTYBEES"
+    }
+  ]
+}

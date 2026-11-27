@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "dataset_name": "nse_bse_surveillance",
+    "source_name": "NSE & BSE ASM / GSM Surveillance Lists (Seeded Reference Snapshot)",
+    "source_url": "https://www.nseindia.com/reports/asm",
+    "bse_source_url": "https://www.bseindia.com/markets/equity/EQReports/asm.aspx",
+    "snapshot_date": "2026-11-27",
+    "is_seeded_snapshot": true,
+    "honesty_note": "Seeded snapshot of commonly surveilled low-cap / high-volatility scrips for offline testing. Production refresh jobs fetch daily NSE/BSE ASM & GSM CSVs."
+  },
+  "records": [
+    {
+      "symbol": "GTLINFRA",
+      "company_name": "GTL Infrastructure Limited",
+      "exchange": "NSE/BSE",
+      "measure": "ASM Long-Term Stage I",
+      "reason": "High price variation and concentrated trading activity",
+      "source_url": "https://www.nseindia.com/reports/asm"
+    },
+    {
+      "symbol": "RPOWER",
+      "company_name": "Reliance Power Limited",
+      "exchange": "NSE/BSE",
+      "measure": "ASM Short-Term Stage I",
+      "reason": "Elevated short-term volatility and circuit hits",
+      "source_url": "https://www.nseindia.com/reports/asm"
+    },
+    {
+      "symbol": "VAKRANGEE",
+      "company_name": "Vakrangee Limited",
+      "exchange": "NSE/BSE",
+      "measure": "ASM Long-Term Stage I",
+      "reason": "Unusual volume and price movement surveillance",
+      "source_url": "https://www.nseindia.com/reports/asm"
+    },
+    {
+      "symbol": "JPPOWER",
+      "company_name": "Jaiprakash Power Ventures Limited",
+      "exchange": "NSE/BSE",
+      "measure": "ASM Short-Term Stage I",
+      "reason": "Elevated volatility and retail volume concentration",
+      "source_url": "https://www.nseindia.com/reports/asm"
+    },
+    {
+      "symbol": "URJA",
+      "company_name": "Urja Global Limited",
+      "exchange": "NSE/BSE",
+      "measure": "GSM Stage II",
+      "reason": "Abnormal price rise not commensurate with financial health",
+      "source_url": "https://www.nseindia.com/reports/gsm"
+    },
+    {
+      "symbol": "ELCIDIN",
+      "company_name": "Elcid Investments Limited",
+      "exchange": "BSE",
+      "measure": "ASM Long-Term Stage IV",
+      "reason": "Extreme price movement and low free-float liquidity",
+      "source_url": "https://www.bseindia.com/markets/equity/EQReports/asm.aspx"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Nivesh Rakshak",
+  "description": "WhatsApp investment-scam checker protecting Indian retail investors with SEBI-cited red flags, in-browser number masking, and multilingual explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

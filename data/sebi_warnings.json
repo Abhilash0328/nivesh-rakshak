@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "dataset_name": "sebi_warnings",
+    "source_name": "SEBI Investor Caution Notices & Enforcement Guidance (Seeded Snapshot)",
+    "source_url": "https://www.sebi.gov.in/media/press-releases.html",
+    "snapshot_date": "2026-11-27",
+    "is_seeded_snapshot": true,
+    "honesty_note": "Summary of official SEBI public cautions regarding WhatsApp/Telegram trading scams, fake FII/QIB apps, guaranteed returns, and unregistered finfluencers."
+  },
+  "records": [
+    {
+      "id": "sebi-caution-fii-apps",
+      "pattern": "fake_fii_qib_trading_app",
+      "title": "SEBI Caution against Fraudulent Trading Apps Claiming FII/QIB Institutional Accounts",
+      "summary": "SEBI has repeatedly cautioned retail investors that FPI/FII institutional accounts are not offered via WhatsApp/Telegram groups or sideloaded APK apps.",
+      "source_url": "https://www.sebi.gov.in/media/press-releases.html"
+    },
+    {
+      "id": "sebi-caution-guaranteed-returns",
+      "pattern": "guaranteed_returns",
+      "title": "SEBI Prohibition on Assured or Guaranteed Equity Returns",
+      "summary": "Under SEBI (Investment Advisers) and (Research Analysts) Regulations, no registered intermediary may promise guaranteed, assured, or risk-free returns in equities.",
+      "source_url": "https://www.sebi.gov.in/legal/regulations.html"
+    },
+    {
+      "id": "sebi-caution-unregistered-tips",
+      "pattern": "unregistered_adviser",
+      "title": "SEBI Caution against Unregistered Stock Tip Providers on Social Media",
+      "summary": "Only SEBI-registered Investment Advisers (INA...) and Research Analysts (INH...) are permitted to provide investment advice or stock recommendations for a fee.",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders.html"
+    },
+    {
+      "id": "sebi-caution-pump-and-dump",
+      "pattern": "pump_and_dump",
+      "title": "SEBI Enforcement Against Coordinated Pump-and-Dump Stock Manipulation",
+      "summary": "Coordinated buying messages targeting low-cap scrips with fixed entry windows and upper-circuit claims are a hallmark of pump-and-dump manipulation under SEBI PFUTP Regulations.",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders.html"
+    },
+    {
+      "id": "sebi-caution-upi-valid",
+      "pattern": "personal_upi_collection",
+      "title": "SEBI Verified Payment & @valid UPI Handle Mechanism",
+      "summary": "SEBI-registered intermediaries must not collect investment funds into personal individual bank accounts or personal mobile-number UPI IDs.",
+      "source_url": "https://www.sebi.gov.in/media/press-releases.html"
+    }
+  ]
+}
